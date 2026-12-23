@@ -1,0 +1,224 @@
+/* Basic page style */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f2f5fa;
+    color: #222;
+}
+
+/* Header */
+header {
+    background-color: #243b64;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* Common section style */
+section {
+    padding: 30px;
+    margin: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #243b64;
+}
+
+/* Welcome section */
+.welcome {
+    text-align: center;
+}
+
+.welcome img {
+    width: 250px;
+    max-width: 100%;
+}
+
+/* Course cards - Flexbox */
+.course-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.course {
+    background-color: #eef1fa;
+    padding: 15px;
+    width: 250px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.course img {
+    width: 100%;
+    height: 130px;
+}
+
+/* Resources and sidebar - CSS Grid */
+.resource-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+.resource {
+    border-bottom: 1px solid #ccc;
+    padding: 10px;
+}
+
+aside {
+    background-color: #eef1fa;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Video and audio */
+.media-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.media-box {
+    flex: 1;
+    min-width: 250px;
+}
+
+video {
+    width: 100%;
+}
+
+audio {
+    width: 100%;
+}
+
+/* About section */
+#about {
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background-color: #243b64;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Forms, errors and pagination */
+.course-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 500px;
+}
+
+input, textarea, select, button {
+    font: inherit;
+    padding: 8px;
+}
+
+.search-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.errors {
+    color: #b00020;
+}
+
+.pagination {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.pagination a {
+    display: inline-block;
+    padding: 6px 12px;
+    border: 1px solid #243b64;
+}
+
+.pagination a.active {
+    background-color: #243b64;
+    color: white;
+}
+
+/* Mobile responsive design */
+@media screen and (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .resource-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .course {
+        width: 100%;
+    }
+
+    section {
+        margin: 10px;
+        padding: 20px;
+    }
+}
+
+/* Course images and card layout */
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+}
+
+.course {
+    display: flex;
+    flex-direction: column;
+    width: auto;
+    overflow-wrap: anywhere;
+}
+
+.course img {
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-radius: 6px;
+    background-color: #dbe2f1;
+}
+
+.card-actions {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-top: auto;
+    padding-top: 10px;
+    border-top: 1px solid #c9d2e6;
+}
+
+.preview {
+    width: 200px;
+    border-radius: 6px;
+}
+
+a:focus-visible, button:focus-visible {
+    outline: 3px solid #e0a800;
+    outline-offset: 2px;
+}
